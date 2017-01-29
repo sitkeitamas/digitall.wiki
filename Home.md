@@ -1,11 +1,10 @@
 Welcome to the digitall wiki!
 
-kutatások
-
-Moodle
-Wordpress
-Joomla
-Drupal
+# CRM:
+* 1. Moodle
+* 1. Wordpress
+* 1. Joomla
+* 1. Drupal
 
 hadoop basic try out
 
