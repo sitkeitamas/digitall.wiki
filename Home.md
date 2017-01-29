@@ -1,10 +1,21 @@
 Welcome to the digitall wiki!
 
 # CRM:
-* 1. Moodle
-* 1. Wordpress
-* 1. Joomla
-* 1. Drupal
+* Moodle
+* Wordpress
+* Joomla
+* Drupal
+
+# WebHosting and VPS providers
+* DIMA.hu
+
+# Cloud:
+* Google
+* Amazon Webservice
+* MS Azure
+
+# CRM:
+
 
 hadoop basic try out
 
@@ -12,10 +23,7 @@ Gravatar - internetes avatar szolgáltató
 
 WizIQ
 
-Cloud:
-Google
-Amazon Webservice
-MS Azure
+
 
 PM and task management:
 Meistertask and mindmeister
@@ -68,7 +76,6 @@ http://gmetrix.com
 http://stackoverflow.com/questions/5528294/how-i-can-test-web-host-provider-speed
 
 https://github.com/sitkeitamas/digitall.git
-
 
 
 
